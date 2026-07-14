@@ -1,0 +1,8 @@
+#ignore all this executables
+*.exe
+*.out
+#ignore object files
+*.o
+*.obj
+#ignore visualstudio code
+.vscode
